@@ -1,0 +1,8 @@
+{
+    "workbench.colorTheme": "Everforest Dark",
+    "editor.fontSize": 24,
+    "editor.fontFamily": "'IosevkaTerm Nerd Font', 'Droid Sans Mono', 'monospace', monospace",
+    "explorer.confirmDelete": false,
+    "mesonbuild.downloadLanguageServer": true,
+    "terminal.integrated.fontFamily": "'CaskadyiaCode Nerd Font'"
+}

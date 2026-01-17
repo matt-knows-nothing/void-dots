@@ -1,0 +1,19 @@
+{
+    "workbench.colorTheme": "Everforest Dark",
+    "editor.fontSize": 24,
+    "editor.fontFamily": "'IosevkaTerm Nerd Font', 'Droid Sans Mono', 'monospace', monospace",
+    "explorer.confirmDelete": false,
+    "mesonbuild.downloadLanguageServer": true,
+    "editor.tabSize": 2,
+    "workbench.iconTheme": "icons",
+    "editor.cursorBlinking": "expand",
+    "workbench.settings.applyToAllProfiles": [
+        "editor.cursorStyle"
+    ],
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "editor.formatOnSave": true,
+    "editor.formatOnPaste": true,
+    "[cpp]": {
+        "editor.defaultFormatter": "xaver.clang-format"
+    }
+}

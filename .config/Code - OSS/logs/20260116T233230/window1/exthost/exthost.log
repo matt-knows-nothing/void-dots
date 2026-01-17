@@ -1,0 +1,68 @@
+2026-01-16 23:32:31.448 [info] Extension host with pid 30837 started
+2026-01-16 23:32:31.448 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/48cbc2fb6642f85b26e84771c35414cc.
+2026-01-16 23:32:31.469 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-16 23:32:31.483 [info] ExtensionService#_doActivateExtension ms-vscode.cpptools, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-16 23:32:31.701 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-16 23:32:31.703 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-16 23:32:31.725 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-16 23:32:31.750 [info] Eager extensions activated
+2026-01-16 23:32:31.759 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:32:31.760 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:32:41.000 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-16 23:32:41.003 [info] Extension host with pid 30837 exiting with code 0
+2026-01-16 23:32:41.250 [info] Extension host with pid 30990 started
+2026-01-16 23:32:41.250 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/48cbc2fb6642f85b26e84771c35414cc.
+2026-01-16 23:32:41.254 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-16 23:32:41.269 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-16 23:32:41.271 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-16 23:32:41.292 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-16 23:32:41.317 [info] Eager extensions activated
+2026-01-16 23:32:41.323 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:32:41.324 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:32:51.402 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-16 23:33:01.621 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-16 23:33:01.629 [info] Extension host with pid 30990 exiting with code 0
+2026-01-16 23:33:01.883 [info] Extension host with pid 31052 started
+2026-01-16 23:33:01.883 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/48cbc2fb6642f85b26e84771c35414cc.
+2026-01-16 23:33:01.887 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-16 23:33:01.902 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-16 23:33:01.903 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-16 23:33:01.923 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-16 23:33:01.949 [info] Eager extensions activated
+2026-01-16 23:33:01.956 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:33:01.957 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:33:21.084 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-16 23:34:27.070 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-16 23:34:27.076 [info] Extension host with pid 31052 exiting with code 0
+2026-01-16 23:34:27.579 [info] Extension host with pid 31358 started
+2026-01-16 23:34:27.579 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/2fae8ab8e91756d1ab9e142916a6723e.
+2026-01-16 23:34:27.588 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-01-16 23:34:27.593 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-16 23:34:27.607 [info] Eager extensions activated
+2026-01-16 23:34:27.608 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:34:27.608 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:34:29.637 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-01-16 23:34:31.759 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:c'
+2026-01-16 23:34:31.811 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-16 23:34:40.255 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-16 23:34:40.255 [error] {"a":true,"b":null}
+2026-01-16 23:34:40.263 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-16 23:34:40.263 [error] {"a":true,"b":null}
+2026-01-16 23:34:40.300 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-16 23:34:40.300 [error] {"a":true,"b":null}
+2026-01-16 23:34:48.738 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-16 23:34:48.738 [error] {"a":true,"b":null}
+2026-01-16 23:35:10.132 [info] ExtensionService#_doActivateExtension sainnhe.everforest, startup: false, activationEvent: 'onStartupFinished'
+2026-01-16 23:35:11.624 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-16 23:35:11.629 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-16 23:35:11.655 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-16 23:35:52.749 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-16 23:35:52.749 [error] {"a":true,"b":null}
+2026-01-16 23:35:52.775 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-16 23:35:52.775 [error] {"a":true,"b":null}
+2026-01-16 23:35:52.833 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-16 23:35:52.833 [error] {"a":true,"b":null}
+2026-01-16 23:35:52.891 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-16 23:35:52.891 [error] {"a":true,"b":null}
+2026-01-16 23:36:11.263 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-16 23:36:11.271 [info] Extension host with pid 31358 exiting with code 0

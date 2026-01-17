@@ -1,0 +1,15 @@
+{
+    "workbench.colorTheme": "Everforest Dark",
+    "editor.fontSize": 24,
+    "editor.fontFamily": "'IosevkaTerm Nerd Font', 'Droid Sans Mono', 'monospace', monospace",
+    "explorer.confirmDelete": false,
+    "mesonbuild.downloadLanguageServer": true,
+    "editor.tabSize": 2,
+    "workbench.iconTheme": "icons",
+    "editor.cursorBlinking": "expand",
+    "workbench.settings.applyToAllProfiles": [
+        "editor.cursorStyle"
+    ],
+    "terminal.integrated.fontFamily": "'JetBrains Mono Nerd Font'",
+    "terminal.integrated.fontLigatures.enabled": true
+}

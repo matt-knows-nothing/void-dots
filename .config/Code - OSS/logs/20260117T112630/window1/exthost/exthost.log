@@ -1,0 +1,509 @@
+2026-01-17 11:26:30.950 [info] Extension host with pid 2720 started
+2026-01-17 11:26:30.950 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/f84c6873dba2249be4e2f36a76d01430.
+2026-01-17 11:26:31.055 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-17 11:26:31.064 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-17 11:26:31.136 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:26:31.142 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:26:31.168 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:26:31.190 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-17 11:26:31.191 [info] ExtensionService#_doActivateExtension mesonbuild.mesonbuild, startup: true, activationEvent: 'workspaceContains:meson.build'
+2026-01-17 11:26:31.227 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-17 11:26:31.246 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-17 11:26:31.398 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.compileCommands is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 11:26:31.403 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.configurationProvider is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 11:26:31.415 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:26:31.415 [error] {"a":true,"b":null}
+2026-01-17 11:26:31.416 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:26:31.416 [error] {"a":true,"b":null}
+2026-01-17 11:26:31.416 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:26:31.416 [error] {"a":true,"b":null}
+2026-01-17 11:26:31.416 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:26:31.416 [error] {"a":true,"b":null}
+2026-01-17 11:26:31.419 [info] Eager extensions activated
+2026-01-17 11:26:31.423 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:26:31.424 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:26:31.433 [info] ExtensionService#_doActivateExtension sainnhe.everforest, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:31:10.474 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-01-17 11:31:33.920 [info] ExtensionService#_doActivateExtension vscode.grunt, startup: false, activationEvent: 'onTaskType:grunt'
+2026-01-17 11:31:33.921 [info] ExtensionService#_doActivateExtension vscode.gulp, startup: false, activationEvent: 'onTaskType:gulp'
+2026-01-17 11:31:33.922 [info] ExtensionService#_doActivateExtension vscode.jake, startup: false, activationEvent: 'onTaskType:jake'
+2026-01-17 11:32:27.201 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:32:27.201 [error] {"a":true,"b":null}
+2026-01-17 11:32:31.669 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:32:31.669 [error] {"a":true,"b":null}
+2026-01-17 11:32:42.976 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:32:42.976 [error] {"a":true,"b":null}
+2026-01-17 11:32:43.004 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:32:43.004 [error] {"a":true,"b":null}
+2026-01-17 11:34:09.846 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:34:09.846 [error] {"a":true,"b":null}
+2026-01-17 11:39:14.533 [info] ExtensionService#_doActivateExtension ms-vscode.cpptools, startup: false, activationEvent: 'onLanguage:c'
+2026-01-17 11:39:38.362 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-17 11:39:38.370 [info] Extension host with pid 2720 exiting with code 0
+2026-01-17 11:39:39.026 [info] Extension host with pid 5297 started
+2026-01-17 11:39:39.026 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/f84c6873dba2249be4e2f36a76d01430.
+2026-01-17 11:39:39.107 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-17 11:39:39.116 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-17 11:39:39.208 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-17 11:39:39.209 [info] ExtensionService#_doActivateExtension mesonbuild.mesonbuild, startup: true, activationEvent: 'workspaceContains:meson.build'
+2026-01-17 11:39:39.248 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-17 11:39:39.270 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-17 11:39:39.294 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:39:39.297 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:39:39.322 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:39:39.386 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:39:39.386 [error] {"a":true,"b":null}
+2026-01-17 11:39:39.439 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.compileCommands is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 11:39:39.439 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.configurationProvider is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 11:39:39.450 [info] Eager extensions activated
+2026-01-17 11:39:39.451 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:39:39.452 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:39:39.464 [info] ExtensionService#_doActivateExtension sainnhe.everforest, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:40:00.007 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:00.007 [error] {"a":true,"b":null}
+2026-01-17 11:40:00.034 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:00.034 [error] {"a":true,"b":null}
+2026-01-17 11:40:00.366 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:00.366 [error] {"a":true,"b":null}
+2026-01-17 11:40:00.393 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:00.393 [error] {"a":true,"b":null}
+2026-01-17 11:40:00.422 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:00.422 [error] {"a":true,"b":null}
+2026-01-17 11:40:05.379 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:05.379 [error] {"a":true,"b":null}
+2026-01-17 11:40:05.435 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:05.435 [error] {"a":true,"b":null}
+2026-01-17 11:40:05.492 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:05.492 [error] {"a":true,"b":null}
+2026-01-17 11:40:05.576 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:05.576 [error] {"a":true,"b":null}
+2026-01-17 11:40:05.662 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:05.662 [error] {"a":true,"b":null}
+2026-01-17 11:40:05.691 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:05.691 [error] {"a":true,"b":null}
+2026-01-17 11:40:05.718 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:05.718 [error] {"a":true,"b":null}
+2026-01-17 11:40:05.747 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:05.747 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.045 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.045 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.073 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.073 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.100 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.100 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.157 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.157 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.212 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.212 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.240 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.240 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.268 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.268 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.296 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.296 [error] {"a":true,"b":null}
+2026-01-17 11:40:06.324 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:06.324 [error] {"a":true,"b":null}
+2026-01-17 11:40:07.217 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:07.217 [error] {"a":true,"b":null}
+2026-01-17 11:40:07.244 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:07.244 [error] {"a":true,"b":null}
+2026-01-17 11:40:07.272 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:07.272 [error] {"a":true,"b":null}
+2026-01-17 11:40:07.620 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:07.620 [error] {"a":true,"b":null}
+2026-01-17 11:40:07.648 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:07.648 [error] {"a":true,"b":null}
+2026-01-17 11:40:07.676 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:07.676 [error] {"a":true,"b":null}
+2026-01-17 11:40:16.607 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:16.607 [error] {"a":true,"b":null}
+2026-01-17 11:40:16.632 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:16.632 [error] {"a":true,"b":null}
+2026-01-17 11:40:17.072 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:17.073 [error] {"a":true,"b":null}
+2026-01-17 11:40:17.242 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:17.242 [error] {"a":true,"b":null}
+2026-01-17 11:40:27.618 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:27.618 [error] {"a":true,"b":null}
+2026-01-17 11:40:32.920 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:32.920 [error] {"a":true,"b":null}
+2026-01-17 11:40:53.387 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:53.387 [error] {"a":true,"b":null}
+2026-01-17 11:40:58.033 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:58.033 [error] {"a":true,"b":null}
+2026-01-17 11:40:58.061 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:58.061 [error] {"a":true,"b":null}
+2026-01-17 11:40:58.089 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:58.089 [error] {"a":true,"b":null}
+2026-01-17 11:40:58.145 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:40:58.145 [error] {"a":true,"b":null}
+2026-01-17 11:41:07.743 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:07.743 [error] {"a":true,"b":null}
+2026-01-17 11:41:07.800 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:07.800 [error] {"a":true,"b":null}
+2026-01-17 11:41:07.856 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:07.856 [error] {"a":true,"b":null}
+2026-01-17 11:41:07.941 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:07.941 [error] {"a":true,"b":null}
+2026-01-17 11:41:07.968 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:07.968 [error] {"a":true,"b":null}
+2026-01-17 11:41:07.997 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:07.997 [error] {"a":true,"b":null}
+2026-01-17 11:41:08.024 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:08.024 [error] {"a":true,"b":null}
+2026-01-17 11:41:08.052 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:08.052 [error] {"a":true,"b":null}
+2026-01-17 11:41:08.080 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:08.080 [error] {"a":true,"b":null}
+2026-01-17 11:41:08.108 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:08.108 [error] {"a":true,"b":null}
+2026-01-17 11:41:08.136 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:08.136 [error] {"a":true,"b":null}
+2026-01-17 11:41:08.165 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:08.165 [error] {"a":true,"b":null}
+2026-01-17 11:41:08.193 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:08.193 [error] {"a":true,"b":null}
+2026-01-17 11:41:09.904 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:09.904 [error] {"a":true,"b":null}
+2026-01-17 11:41:09.932 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:09.932 [error] {"a":true,"b":null}
+2026-01-17 11:41:09.960 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:09.960 [error] {"a":true,"b":null}
+2026-01-17 11:41:10.081 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:10.081 [error] {"a":true,"b":null}
+2026-01-17 11:41:10.108 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:10.108 [error] {"a":true,"b":null}
+2026-01-17 11:41:10.138 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:10.138 [error] {"a":true,"b":null}
+2026-01-17 11:41:10.165 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:10.165 [error] {"a":true,"b":null}
+2026-01-17 11:41:10.195 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:10.195 [error] {"a":true,"b":null}
+2026-01-17 11:41:10.214 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:10.214 [error] {"a":true,"b":null}
+2026-01-17 11:41:10.241 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:10.241 [error] {"a":true,"b":null}
+2026-01-17 11:41:10.269 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:10.269 [error] {"a":true,"b":null}
+2026-01-17 11:41:48.554 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:48.554 [error] {"a":true,"b":null}
+2026-01-17 11:41:48.582 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:41:48.582 [error] {"a":true,"b":null}
+2026-01-17 11:42:14.752 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:42:14.752 [error] {"a":true,"b":null}
+2026-01-17 11:42:35.495 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-01-17 11:43:22.176 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:43:22.176 [error] {"a":true,"b":null}
+2026-01-17 11:43:22.205 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:43:22.205 [error] {"a":true,"b":null}
+2026-01-17 11:43:22.351 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:43:22.351 [error] {"a":true,"b":null}
+2026-01-17 11:43:22.380 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:43:22.380 [error] {"a":true,"b":null}
+2026-01-17 11:43:22.409 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:43:22.409 [error] {"a":true,"b":null}
+2026-01-17 11:43:22.437 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:43:22.437 [error] {"a":true,"b":null}
+2026-01-17 11:43:23.050 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:43:23.050 [error] {"a":true,"b":null}
+2026-01-17 11:43:28.717 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:43:28.717 [error] {"a":true,"b":null}
+2026-01-17 11:43:59.362 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-17 11:43:59.371 [info] Extension host with pid 5297 exiting with code 0
+2026-01-17 11:43:59.911 [info] Extension host with pid 6363 started
+2026-01-17 11:43:59.911 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/855c6757a5300367864aa1b1995b4fbb.
+2026-01-17 11:43:59.916 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-17 11:43:59.931 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-17 11:43:59.936 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-17 11:43:59.957 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-17 11:43:59.988 [info] Eager extensions activated
+2026-01-17 11:43:59.994 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:43:59.995 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:44:00.003 [info] ExtensionService#_doActivateExtension sainnhe.everforest, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:44:03.908 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:c'
+2026-01-17 11:44:11.226 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:44:11.226 [error] {"a":true,"b":null}
+2026-01-17 11:44:11.646 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:44:11.646 [error] {"a":true,"b":null}
+2026-01-17 11:44:55.327 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:44:55.327 [error] {"a":true,"b":null}
+2026-01-17 11:44:56.450 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:44:56.450 [error] {"a":true,"b":null}
+2026-01-17 11:45:00.697 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:45:00.697 [error] {"a":true,"b":null}
+2026-01-17 11:45:10.624 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:45:10.624 [error] {"a":true,"b":null}
+2026-01-17 11:45:25.987 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:45:25.987 [error] {"a":true,"b":null}
+2026-01-17 11:45:26.015 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:45:26.015 [error] {"a":true,"b":null}
+2026-01-17 11:45:31.573 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:45:31.573 [error] {"a":true,"b":null}
+2026-01-17 11:45:31.601 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:45:31.601 [error] {"a":true,"b":null}
+2026-01-17 11:46:00.435 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:46:00.435 [error] {"a":true,"b":null}
+2026-01-17 11:46:42.278 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:46:42.278 [error] {"a":true,"b":null}
+2026-01-17 11:46:42.334 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:46:42.334 [error] {"a":true,"b":null}
+2026-01-17 11:46:42.390 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 11:46:42.390 [error] {"a":true,"b":null}
+2026-01-17 11:59:54.363 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-17 11:59:54.368 [info] Extension host with pid 6363 exiting with code 0
+2026-01-17 11:59:54.913 [info] Extension host with pid 9222 started
+2026-01-17 11:59:54.913 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/6f2ff8a5707ec4552835558c08e08cff.
+2026-01-17 11:59:54.919 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:59:54.923 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:59:54.950 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 11:59:54.974 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-17 11:59:55.087 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-17 11:59:55.088 [info] ExtensionService#_doActivateExtension mesonbuild.mesonbuild, startup: true, activationEvent: 'workspaceContains:meson.build'
+2026-01-17 11:59:55.117 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-17 11:59:55.136 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-17 11:59:55.290 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.compileCommands is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 11:59:55.292 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.configurationProvider is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 11:59:55.308 [info] Eager extensions activated
+2026-01-17 11:59:55.309 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:59:55.310 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:59:55.318 [info] ExtensionService#_doActivateExtension sainnhe.everforest, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 11:59:56.319 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-17 12:01:54.344 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:54.344 [error] {"a":true,"b":null}
+2026-01-17 12:01:54.364 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:54.364 [error] {"a":true,"b":null}
+2026-01-17 12:01:54.392 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:54.392 [error] {"a":true,"b":null}
+2026-01-17 12:01:54.448 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:54.448 [error] {"a":true,"b":null}
+2026-01-17 12:01:54.504 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:54.504 [error] {"a":true,"b":null}
+2026-01-17 12:01:54.532 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:54.532 [error] {"a":true,"b":null}
+2026-01-17 12:01:55.443 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:55.443 [error] {"a":true,"b":null}
+2026-01-17 12:01:55.471 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:55.471 [error] {"a":true,"b":null}
+2026-01-17 12:01:55.499 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:01:55.499 [error] {"a":true,"b":null}
+2026-01-17 12:02:19.094 [info] ExtensionService#_doActivateExtension xaver.clang-format, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-17 12:02:45.504 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:02:45.504 [error] {"a":true,"b":null}
+2026-01-17 12:02:45.588 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:02:45.588 [error] {"a":true,"b":null}
+2026-01-17 12:07:43.898 [info] ExtensionService#_doActivateExtension vscode.grunt, startup: false, activationEvent: 'onTaskType:grunt'
+2026-01-17 12:07:43.899 [info] ExtensionService#_doActivateExtension vscode.gulp, startup: false, activationEvent: 'onTaskType:gulp'
+2026-01-17 12:07:43.900 [info] ExtensionService#_doActivateExtension vscode.jake, startup: false, activationEvent: 'onTaskType:jake'
+2026-01-17 12:07:43.901 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTaskType:npm'
+2026-01-17 12:07:44.452 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.configurationProvider is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 12:09:09.136 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:09:09.136 [error] {"a":true,"b":null}
+2026-01-17 12:09:09.163 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:09:09.163 [error] {"a":true,"b":null}
+2026-01-17 12:09:19.033 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:09:19.033 [error] {"a":true,"b":null}
+2026-01-17 12:09:19.060 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:09:19.060 [error] {"a":true,"b":null}
+2026-01-17 12:10:26.669 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:10:26.669 [error] {"a":true,"b":null}
+2026-01-17 12:10:26.696 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:10:26.696 [error] {"a":true,"b":null}
+2026-01-17 12:10:26.723 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:10:26.723 [error] {"a":true,"b":null}
+2026-01-17 12:10:30.917 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:10:30.917 [error] {"a":true,"b":null}
+2026-01-17 12:11:02.963 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:11:02.963 [error] {"a":true,"b":null}
+2026-01-17 12:11:02.991 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:11:02.991 [error] {"a":true,"b":null}
+2026-01-17 12:11:03.018 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:11:03.018 [error] {"a":true,"b":null}
+2026-01-17 12:11:05.291 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:11:05.291 [error] {"a":true,"b":null}
+2026-01-17 12:11:10.769 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:11:10.769 [error] {"a":true,"b":null}
+2026-01-17 12:12:22.282 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:22.282 [error] {"a":true,"b":null}
+2026-01-17 12:12:22.307 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:22.307 [error] {"a":true,"b":null}
+2026-01-17 12:12:22.334 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:22.334 [error] {"a":true,"b":null}
+2026-01-17 12:12:22.362 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:22.362 [error] {"a":true,"b":null}
+2026-01-17 12:12:47.464 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:47.464 [error] {"a":true,"b":null}
+2026-01-17 12:12:47.492 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:47.492 [error] {"a":true,"b":null}
+2026-01-17 12:12:49.788 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:49.788 [error] {"a":true,"b":null}
+2026-01-17 12:12:49.816 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:49.816 [error] {"a":true,"b":null}
+2026-01-17 12:12:49.843 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:49.843 [error] {"a":true,"b":null}
+2026-01-17 12:12:49.899 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:12:49.899 [error] {"a":true,"b":null}
+2026-01-17 12:13:20.272 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:13:20.272 [error] {"a":true,"b":null}
+2026-01-17 12:13:22.367 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:13:22.367 [error] {"a":true,"b":null}
+2026-01-17 12:13:22.396 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:13:22.396 [error] {"a":true,"b":null}
+2026-01-17 12:13:22.423 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:13:22.423 [error] {"a":true,"b":null}
+2026-01-17 12:13:22.477 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:13:22.477 [error] {"a":true,"b":null}
+2026-01-17 12:13:23.236 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:13:23.236 [error] {"a":true,"b":null}
+2026-01-17 12:15:59.853 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.configurationProvider is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 12:16:05.375 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.configurationProvider is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 12:16:37.973 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:16:37.973 [error] {"a":true,"b":null}
+2026-01-17 12:16:38.008 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:16:38.008 [error] {"a":true,"b":null}
+2026-01-17 12:16:50.912 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:16:50.912 [error] {"a":true,"b":null}
+2026-01-17 12:16:50.940 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:16:50.940 [error] {"a":true,"b":null}
+2026-01-17 12:16:50.969 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:16:50.969 [error] {"a":true,"b":null}
+2026-01-17 12:16:51.026 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:16:51.026 [error] {"a":true,"b":null}
+2026-01-17 12:16:51.073 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:16:51.073 [error] {"a":true,"b":null}
+2026-01-17 12:16:51.109 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:16:51.109 [error] {"a":true,"b":null}
+2026-01-17 12:17:53.642 [error] CodeExpectedError: Unable to write to Workspace Settings because C_Cpp.default.configurationProvider is not a registered configuration.
+    at Cpt.z (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:6793)
+    at Cpt.F (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:9281)
+    at Cpt.o (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3874)
+    at Object.factory (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3774)
+    at iC.j (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75271)
+    at vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75183
+    at new Promise (<anonymous>)
+    at iC.queue (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:30:75125)
+    at Cpt.writeConfiguration (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:3743)
+    at RXs.Hb (vscode-file://vscode-app/usr/lib/code-oss/resources/app/out/vs/workbench/workbench.desktop.main.js:3235:42634)
+2026-01-17 12:21:24.073 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:21:24.073 [error] {"a":true,"b":null}
+2026-01-17 12:21:24.130 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:21:24.130 [error] {"a":true,"b":null}
+2026-01-17 12:21:24.241 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:21:24.241 [error] {"a":true,"b":null}
+2026-01-17 12:22:33.626 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:22:33.626 [error] {"a":true,"b":null}
+2026-01-17 12:23:14.484 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-17 12:23:14.485 [error] {"a":false,"b":{"z":1,"w":{"i":-1,"end":0},"u":[{"id":8683}]}}
+2026-01-17 12:23:59.894 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-17 12:23:59.899 [info] Extension host with pid 9222 exiting with code 0
+2026-01-17 12:24:00.184 [info] Extension host with pid 15451 started
+2026-01-17 12:24:00.184 [info] Skipping acquiring lock for /home/matt/.config/Code - OSS/User/workspaceStorage/6f2ff8a5707ec4552835558c08e08cff.
+2026-01-17 12:24:00.188 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 12:24:00.193 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 12:24:00.218 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-01-17 12:24:00.242 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-17 12:24:00.249 [info] ExtensionService#_doActivateExtension xaver.clang-format, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-17 12:24:00.251 [info] ExtensionService#_doActivateExtension mesonbuild.mesonbuild, startup: false, activationEvent: 'onView:meson-project'
+2026-01-17 12:24:00.278 [info] ExtensionService#_doActivateExtension vscode.grunt, startup: false, activationEvent: 'onTaskType:grunt'
+2026-01-17 12:24:00.278 [info] ExtensionService#_doActivateExtension vscode.gulp, startup: false, activationEvent: 'onTaskType:gulp'
+2026-01-17 12:24:00.279 [info] ExtensionService#_doActivateExtension vscode.jake, startup: false, activationEvent: 'onTaskType:jake'
+2026-01-17 12:24:00.280 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTaskType:npm'
+2026-01-17 12:24:00.406 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-17 12:24:00.407 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-17 12:24:00.430 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-17 12:24:00.452 [info] Eager extensions activated
+2026-01-17 12:24:00.457 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 12:24:00.458 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 12:24:00.466 [info] ExtensionService#_doActivateExtension sainnhe.everforest, startup: false, activationEvent: 'onStartupFinished'
+2026-01-17 12:24:00.493 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-17 12:24:14.051 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-17 12:24:14.057 [info] Extension host with pid 15451 exiting with code 0

@@ -1,0 +1,4 @@
+2026-01-17 12:24:18.739 [info] ComputeTargetPlatform: linux-x64
+2026-01-17 12:24:18.772 [info] Marked extension as removed ms-vscode.cpptools-1.29.3-linux-x64
+2026-01-17 12:24:18.787 [info] Deleted marked for removal extension from disk ms-vscode.cpptools /home/matt/.vscode-oss/extensions/ms-vscode.cpptools-1.29.3-linux-x64
+2026-01-17 12:24:21.000 [info] ComputeTargetPlatform: linux-x64

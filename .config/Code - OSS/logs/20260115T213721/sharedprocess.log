@@ -1,0 +1,23 @@
+2026-01-15 21:37:22.530 [info] ComputeTargetPlatform: linux-x64
+2026-01-15 21:37:31.542 [info] ComputeTargetPlatform: linux-x64
+2026-01-15 21:37:37.524 [info] Getting Manifest... ms-vscode.cpptools
+2026-01-15 21:37:37.594 [info] Installing extension: ms-vscode.cpptools {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/matt/.vscode-oss/extensions/extensions.json","path":"/home/matt/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.100.3","date":"2025-07-19T16:51:29.935Z"}}
+2026-01-15 21:37:40.142 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js
+2026-01-15 21:37:40.143 [info] Extension signature verification is not done: ms-vscode.cpptools
+2026-01-15 21:37:40.143 [error] Error while installing the extension ms-vscode.cpptools Signature verification was not executed. vscode-userdata:/home/matt/.vscode-oss/extensions/extensions.json
+2026-01-15 21:37:40.145 [error] [uncaught exception in sharedProcess]: Signature verification was not executed.: SignatureVerificationInternal: Signature verification was not executed.
+    at yh.xb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:63971)
+    at async yh.wb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62886)
+2026-01-15 21:37:52.194 [info] Getting Manifest... ms-vscode.cpptools
+2026-01-15 21:37:52.203 [info] Installing extension: ms-vscode.cpptools {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/matt/.vscode-oss/extensions/extensions.json","path":"/home/matt/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.100.3","date":"2025-07-19T16:51:29.935Z"}}
+2026-01-15 21:37:55.129 [error] Could not load vsce-sign module Cannot find package '@vscode/vsce-sign' imported from /usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js
+2026-01-15 21:37:55.130 [info] Extension signature verification is not done: ms-vscode.cpptools
+2026-01-15 21:37:55.141 [error] Error while installing the extension ms-vscode.cpptools Signature verification was not executed. vscode-userdata:/home/matt/.vscode-oss/extensions/extensions.json
+2026-01-15 21:37:55.142 [error] [uncaught exception in sharedProcess]: Signature verification was not executed.: SignatureVerificationInternal: Signature verification was not executed.
+    at yh.xb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:63971)
+    at async yh.wb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62886)
+2026-01-15 21:37:56.254 [info] Getting Manifest... ms-vscode.cpptools
+2026-01-15 21:37:56.291 [info] Installing extension: ms-vscode.cpptools {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"donotVerifySignature":true,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/matt/.vscode-oss/extensions/extensions.json","path":"/home/matt/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.100.3","date":"2025-07-19T16:51:29.935Z"}}
+2026-01-15 21:38:01.483 [info] Extracted extension to file:///home/matt/.vscode-oss/extensions/ms-vscode.cpptools-1.29.3-linux-x64: ms-vscode.cpptools
+2026-01-15 21:38:01.492 [info] Renamed to /home/matt/.vscode-oss/extensions/ms-vscode.cpptools-1.29.3-linux-x64
+2026-01-15 21:38:01.513 [info] Extension installed successfully: ms-vscode.cpptools vscode-userdata:/home/matt/.vscode-oss/extensions/extensions.json

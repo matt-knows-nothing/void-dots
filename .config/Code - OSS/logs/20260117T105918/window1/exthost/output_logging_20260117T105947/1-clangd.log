@@ -1,0 +1,483 @@
+I[11:00:01.900] clangd version 21.1.7
+I[11:00:01.900] Features: linux
+I[11:00:01.900] PID: 24160
+I[11:00:01.900] Working directory: /home/matt/Repos/tinywm
+I[11:00:01.900] argv[0]: /usr/bin/clangd
+I[11:00:01.900] Starting LSP over stdin/stdout
+I[11:00:01.900] <-- initialize(0)
+I[11:00:01.901] --> reply:initialize(0) 0 ms
+I[11:00:01.902] <-- initialized
+I[11:00:01.905] <-- textDocument/didOpen
+I[11:00:01.905] Failed to find compilation database for /home/matt/Repos/tinywm/main.c
+I[11:00:01.905] ASTWorker building file /home/matt/Repos/tinywm/main.c version 1 with command clangd fallback
+[/home/matt/Repos/tinywm]
+/usr/lib/llvm/21/bin/clang -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /home/matt/Repos/tinywm/main.c
+I[11:00:01.906] <-- textDocument/documentSymbol(1)
+I[11:00:01.906] <-- textDocument/documentLink(2)
+I[11:00:01.906] --> textDocument/clangd.fileStatus
+I[11:00:01.907] <-- textDocument/inlayHint(3)
+I[11:00:01.910] Built preamble of size 244748 for file /home/matt/Repos/tinywm/main.c version 1 in 0.00 seconds
+I[11:00:01.910] --> workspace/semanticTokens/refresh(0)
+I[11:00:01.911] <-- reply(0)
+I[11:00:01.911] Indexing c17 standard library in the context of /home/matt/Repos/tinywm/main.c
+I[11:00:01.911] <-- textDocument/semanticTokens/full(4)
+I[11:00:01.913] --> textDocument/publishDiagnostics
+I[11:00:01.913] --> textDocument/inactiveRegions
+I[11:00:01.913] --> reply:textDocument/documentSymbol(1) 7 ms
+I[11:00:01.913] --> reply:textDocument/documentLink(2) 7 ms
+I[11:00:01.913] --> reply:textDocument/inlayHint(3) 6 ms
+I[11:00:01.913] --> reply:textDocument/semanticTokens/full(4) 1 ms
+I[11:00:01.913] --> textDocument/clangd.fileStatus
+I[11:00:01.934] Indexed c17 standard library: 2885 symbols, 10 filtered
+I[11:00:02.204] <-- textDocument/documentSymbol(5)
+I[11:00:02.204] --> reply:textDocument/documentSymbol(5) 0 ms
+I[11:00:02.204] --> textDocument/clangd.fileStatus
+I[11:00:02.430] <-- textDocument/foldingRange(6)
+I[11:00:02.431] --> reply:textDocument/foldingRange(6) 0 ms
+I[11:00:03.489] <-- textDocument/didClose
+I[11:00:03.489] --> textDocument/publishDiagnostics
+I[11:00:04.023] <-- textDocument/didOpen
+I[11:00:04.023] Failed to find compilation database for /home/matt/Repos/tinywm/main.c
+I[11:00:04.023] ASTWorker building file /home/matt/Repos/tinywm/main.c version 1 with command clangd fallback
+[/home/matt/Repos/tinywm]
+/usr/lib/llvm/21/bin/clang -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /home/matt/Repos/tinywm/main.c
+I[11:00:04.024] --> textDocument/clangd.fileStatus
+I[11:00:04.027] Built preamble of size 244748 for file /home/matt/Repos/tinywm/main.c version 1 in 0.00 seconds
+I[11:00:04.027] --> workspace/semanticTokens/refresh(1)
+I[11:00:04.028] <-- textDocument/documentSymbol(7)
+I[11:00:04.029] <-- reply(1)
+I[11:00:04.029] --> textDocument/publishDiagnostics
+I[11:00:04.029] --> textDocument/inactiveRegions
+I[11:00:04.029] --> reply:textDocument/documentSymbol(7) 0 ms
+I[11:00:04.029] --> textDocument/clangd.fileStatus
+I[11:00:04.037] <-- textDocument/semanticTokens/full(8)
+I[11:00:04.037] --> reply:textDocument/semanticTokens/full(8) 0 ms
+I[11:00:04.037] --> textDocument/clangd.fileStatus
+I[11:00:04.038] <-- textDocument/inlayHint(9)
+I[11:00:04.038] --> reply:textDocument/inlayHint(9) 0 ms
+I[11:00:04.038] --> textDocument/clangd.fileStatus
+I[11:00:04.039] <-- textDocument/documentLink(10)
+I[11:00:04.039] --> reply:textDocument/documentLink(10) 0 ms
+I[11:00:04.039] --> textDocument/clangd.fileStatus
+I[11:00:04.224] <-- textDocument/foldingRange(11)
+I[11:00:04.224] --> reply:textDocument/foldingRange(11) 0 ms
+I[11:00:04.325] <-- textDocument/documentSymbol(12)
+I[11:00:04.325] --> reply:textDocument/documentSymbol(12) 0 ms
+I[11:00:04.325] --> textDocument/clangd.fileStatus
+I[11:00:04.326] <-- textDocument/foldingRange(13)
+I[11:00:04.326] --> reply:textDocument/foldingRange(13) 0 ms
+I[11:00:04.343] <-- textDocument/semanticTokens/full/delta(14)
+I[11:00:04.343] --> reply:textDocument/semanticTokens/full/delta(14) 0 ms
+I[11:00:04.343] --> textDocument/clangd.fileStatus
+I[11:00:06.659] <-- $/setTrace
+I[11:00:06.659] unhandled notification $/setTrace
+I[11:00:06.660] <-- textDocument/documentLink(15)
+I[11:00:06.660] --> reply:textDocument/documentLink(15) 0 ms
+I[11:00:06.660] --> textDocument/clangd.fileStatus
+I[11:00:06.669] <-- textDocument/didClose
+I[11:00:06.669] --> textDocument/publishDiagnostics
+I[11:00:06.669] <-- $/cancelRequest
+I[11:00:07.219] <-- textDocument/didOpen
+I[11:00:07.219] Failed to find compilation database for /home/matt/Repos/tinywm/tinywm.c
+I[11:00:07.219] ASTWorker building file /home/matt/Repos/tinywm/tinywm.c version 1 with command clangd fallback
+[/home/matt/Repos/tinywm]
+/usr/lib/llvm/21/bin/clang -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /home/matt/Repos/tinywm/tinywm.c
+I[11:00:07.219] --> textDocument/clangd.fileStatus
+I[11:00:07.224] <-- textDocument/codeAction(16)
+I[11:00:07.225] <-- textDocument/documentSymbol(17)
+I[11:00:07.244] <-- textDocument/semanticTokens/full(18)
+I[11:00:07.245] <-- textDocument/inlayHint(19)
+I[11:00:07.246] <-- textDocument/documentLink(20)
+I[11:00:07.257] Built preamble of size 1592888 for file /home/matt/Repos/tinywm/tinywm.c version 1 in 0.04 seconds
+I[11:00:07.257] --> workspace/semanticTokens/refresh(2)
+I[11:00:07.258] <-- reply(2)
+I[11:00:07.260] --> textDocument/publishDiagnostics
+I[11:00:07.260] --> textDocument/inactiveRegions
+I[11:00:07.260] --> reply:textDocument/codeAction(16) 35 ms
+I[11:00:07.260] --> reply:textDocument/documentSymbol(17) 35 ms
+I[11:00:07.260] --> reply:textDocument/semanticTokens/full(18) 15 ms
+I[11:00:07.260] --> reply:textDocument/inlayHint(19) 14 ms
+I[11:00:07.260] --> reply:textDocument/documentLink(20) 14 ms
+I[11:00:07.260] --> textDocument/clangd.fileStatus
+I[11:00:07.420] <-- textDocument/foldingRange(21)
+I[11:00:07.420] --> reply:textDocument/foldingRange(21) 0 ms
+I[11:00:07.520] <-- textDocument/documentSymbol(22)
+I[11:00:07.520] --> reply:textDocument/documentSymbol(22) 0 ms
+I[11:00:07.520] --> textDocument/clangd.fileStatus
+I[11:00:07.565] <-- textDocument/semanticTokens/full/delta(23)
+I[11:00:07.565] --> reply:textDocument/semanticTokens/full/delta(23) 0 ms
+I[11:00:07.565] --> textDocument/clangd.fileStatus
+I[11:00:07.751] <-- textDocument/didClose
+I[11:00:07.751] --> textDocument/publishDiagnostics
+I[11:00:09.908] <-- textDocument/didOpen
+I[11:00:09.908] Failed to find compilation database for /home/matt/Repos/tinywm/tinywm.c
+I[11:00:09.908] ASTWorker building file /home/matt/Repos/tinywm/tinywm.c version 1 with command clangd fallback
+[/home/matt/Repos/tinywm]
+/usr/lib/llvm/21/bin/clang -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /home/matt/Repos/tinywm/tinywm.c
+I[11:00:09.909] --> textDocument/clangd.fileStatus
+I[11:00:09.912] <-- textDocument/codeAction(24)
+I[11:00:09.912] <-- textDocument/documentSymbol(25)
+I[11:00:09.922] <-- textDocument/semanticTokens/full(26)
+I[11:00:09.923] <-- textDocument/inlayHint(27)
+I[11:00:09.923] <-- textDocument/documentLink(28)
+I[11:00:09.935] Built preamble of size 1592888 for file /home/matt/Repos/tinywm/tinywm.c version 1 in 0.03 seconds
+I[11:00:09.935] --> workspace/semanticTokens/refresh(3)
+I[11:00:09.935] <-- reply(3)
+I[11:00:09.938] --> textDocument/publishDiagnostics
+I[11:00:09.938] --> textDocument/inactiveRegions
+I[11:00:09.938] --> reply:textDocument/codeAction(24) 25 ms
+I[11:00:09.938] --> reply:textDocument/documentSymbol(25) 25 ms
+I[11:00:09.938] --> reply:textDocument/semanticTokens/full(26) 15 ms
+I[11:00:09.938] --> reply:textDocument/inlayHint(27) 14 ms
+I[11:00:09.938] --> reply:textDocument/documentLink(28) 14 ms
+I[11:00:09.938] --> textDocument/clangd.fileStatus
+I[11:00:10.109] <-- textDocument/foldingRange(29)
+I[11:00:10.110] --> reply:textDocument/foldingRange(29) 0 ms
+I[11:00:10.210] <-- textDocument/documentSymbol(30)
+I[11:00:10.210] --> reply:textDocument/documentSymbol(30) 0 ms
+I[11:00:10.210] --> textDocument/clangd.fileStatus
+I[11:00:10.241] <-- textDocument/semanticTokens/full/delta(31)
+I[11:00:10.241] --> reply:textDocument/semanticTokens/full/delta(31) 0 ms
+I[11:00:10.241] --> textDocument/clangd.fileStatus
+I[11:00:11.903] <-- textDocument/definition(32)
+I[11:00:11.903] --> reply:textDocument/definition(32) 0 ms
+I[11:00:11.903] --> textDocument/clangd.fileStatus
+I[11:00:11.908] <-- textDocument/didOpen
+I[11:00:11.908] <-- textDocument/didClose
+I[11:00:11.908] --> textDocument/publishDiagnostics
+I[11:00:11.908] Failed to find compilation database for /home/matt/Repos/tinywm/display.h
+I[11:00:11.908] ASTWorker building file /home/matt/Repos/tinywm/display.h version 1 with command clangd fallback
+[/home/matt/Repos/tinywm]
+/usr/lib/llvm/21/bin/clang -xobjective-c++-header -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /home/matt/Repos/tinywm/display.h
+I[11:00:11.969] <-- textDocument/hover(33)
+I[11:00:11.969] --> reply:textDocument/hover(33) 0 ms
+I[11:00:11.969] --> textDocument/clangd.fileStatus
+I[11:00:12.229] <-- textDocument/documentHighlight(34)
+I[11:00:12.229] --> reply:textDocument/documentHighlight(34) 0 ms
+I[11:00:12.229] --> textDocument/clangd.fileStatus
+I[11:00:12.239] <-- textDocument/definition(35)
+I[11:00:12.239] --> reply:textDocument/definition(35) 0 ms
+I[11:00:12.239] --> textDocument/clangd.fileStatus
+I[11:00:12.247] <-- textDocument/didOpen
+I[11:00:12.247] Failed to find compilation database for /home/matt/Repos/tinywm/display.h
+I[11:00:12.247] ASTWorker building file /home/matt/Repos/tinywm/display.h version 1 with command clangd fallback
+[/home/matt/Repos/tinywm]
+/usr/lib/llvm/21/bin/clang -xobjective-c++-header -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /home/matt/Repos/tinywm/display.h
+I[11:00:12.248] --> textDocument/clangd.fileStatus
+I[11:00:12.252] <-- textDocument/codeAction(36)
+I[11:00:12.252] <-- textDocument/documentSymbol(37)
+I[11:00:12.279] Built preamble of size 1061412 for file /home/matt/Repos/tinywm/display.h version 1 in 0.03 seconds
+I[11:00:12.279] --> workspace/semanticTokens/refresh(4)
+I[11:00:12.279] Indexing c++17 standard library in the context of /home/matt/Repos/tinywm/display.h
+I[11:00:12.279] <-- reply(4)
+I[11:00:12.284] --> textDocument/publishDiagnostics
+I[11:00:12.284] --> textDocument/inactiveRegions
+I[11:00:12.284] --> reply:textDocument/codeAction(36) 32 ms
+I[11:00:12.284] --> reply:textDocument/documentSymbol(37) 32 ms
+I[11:00:12.284] --> textDocument/clangd.fileStatus
+I[11:00:12.346] <-- textDocument/semanticTokens/full(38)
+I[11:00:12.346] --> reply:textDocument/semanticTokens/full(38) 0 ms
+I[11:00:12.346] --> textDocument/clangd.fileStatus
+I[11:00:12.351] <-- textDocument/inlayHint(39)
+I[11:00:12.351] <-- textDocument/documentLink(40)
+I[11:00:12.351] --> reply:textDocument/inlayHint(39) 0 ms
+I[11:00:12.351] --> reply:textDocument/documentLink(40) 0 ms
+I[11:00:12.351] --> textDocument/clangd.fileStatus
+I[11:00:12.449] <-- textDocument/foldingRange(41)
+I[11:00:12.449] --> reply:textDocument/foldingRange(41) 0 ms
+I[11:00:12.518] <-- textDocument/hover(42)
+I[11:00:12.518] --> reply:textDocument/hover(42) 0 ms
+I[11:00:12.518] --> textDocument/clangd.fileStatus
+I[11:00:12.550] <-- textDocument/documentSymbol(43)
+I[11:00:12.550] --> reply:textDocument/documentSymbol(43) 0 ms
+I[11:00:12.550] --> textDocument/clangd.fileStatus
+I[11:00:12.657] <-- textDocument/semanticTokens/full/delta(44)
+I[11:00:12.657] --> reply:textDocument/semanticTokens/full/delta(44) 0 ms
+I[11:00:12.657] --> textDocument/clangd.fileStatus
+I[11:00:12.663] Indexed c++17 standard library (incomplete due to errors): 13976 symbols, 2225 filtered
+I[11:00:13.443] <-- textDocument/didClose
+I[11:00:13.443] --> textDocument/publishDiagnostics
+I[11:00:13.448] <-- textDocument/codeAction(45)
+I[11:00:13.448] --> reply:textDocument/codeAction(45) 0 ms
+I[11:00:13.448] --> textDocument/clangd.fileStatus
+I[11:00:13.455] <-- textDocument/inlayHint(46)
+I[11:00:13.455] --> reply:textDocument/inlayHint(46) 0 ms
+I[11:00:13.455] --> textDocument/clangd.fileStatus
+I[11:00:13.455] <-- textDocument/documentLink(47)
+I[11:00:13.455] --> reply:textDocument/documentLink(47) 0 ms
+I[11:00:13.455] --> textDocument/clangd.fileStatus
+I[11:00:13.499] <-- textDocument/documentHighlight(48)
+I[11:00:13.499] --> reply:textDocument/documentHighlight(48) 0 ms
+I[11:00:13.499] --> textDocument/clangd.fileStatus
+I[11:00:13.645] <-- textDocument/foldingRange(49)
+I[11:00:13.645] --> reply:textDocument/foldingRange(49) 0 ms
+I[11:00:13.696] <-- textDocument/codeAction(50)
+I[11:00:13.696] --> reply:textDocument/codeAction(50) 0 ms
+I[11:00:13.696] --> textDocument/clangd.fileStatus
+I[11:00:13.744] <-- textDocument/semanticTokens/full/delta(51)
+I[11:00:13.744] --> reply:textDocument/semanticTokens/full/delta(51) 0 ms
+I[11:00:13.744] --> textDocument/clangd.fileStatus
+I[11:00:13.745] <-- textDocument/documentSymbol(52)
+I[11:00:13.745] --> reply:textDocument/documentSymbol(52) 0 ms
+I[11:00:13.745] --> textDocument/clangd.fileStatus
+I[11:00:13.894] <-- textDocument/hover(53)
+I[11:00:13.894] --> reply:textDocument/hover(53) 0 ms
+I[11:00:13.894] --> textDocument/clangd.fileStatus
+I[11:00:13.896] <-- textDocument/definition(54)
+I[11:00:13.896] --> reply:textDocument/definition(54) 0 ms
+I[11:00:13.896] --> textDocument/clangd.fileStatus
+I[11:00:13.901] <-- textDocument/didOpen
+I[11:00:13.901] <-- textDocument/didClose
+I[11:00:13.901] --> textDocument/publishDiagnostics
+I[11:00:13.901] Failed to find compilation database for /usr/include/X11/Xlib-xcb.h
+I[11:00:13.901] ASTWorker building file /usr/include/X11/Xlib-xcb.h version 1 with command clangd fallback
+[/usr/include/X11]
+/usr/lib/llvm/21/bin/clang -xobjective-c++-header -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /usr/include/X11/Xlib-xcb.h
+I[11:00:14.007] <-- textDocument/documentHighlight(55)
+I[11:00:14.007] --> reply:textDocument/documentHighlight(55) 0 ms
+I[11:00:14.007] --> textDocument/clangd.fileStatus
+I[11:00:14.020] <-- textDocument/definition(56)
+I[11:00:14.020] --> reply:textDocument/definition(56) 0 ms
+I[11:00:14.020] --> textDocument/clangd.fileStatus
+I[11:00:14.027] <-- textDocument/didOpen
+I[11:00:14.027] Failed to find compilation database for /usr/include/X11/Xlib-xcb.h
+I[11:00:14.027] ASTWorker building file /usr/include/X11/Xlib-xcb.h version 1 with command clangd fallback
+[/usr/include/X11]
+/usr/lib/llvm/21/bin/clang -xobjective-c++-header -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /usr/include/X11/Xlib-xcb.h
+I[11:00:14.028] --> textDocument/clangd.fileStatus
+I[11:00:14.033] <-- textDocument/codeAction(57)
+I[11:00:14.033] <-- textDocument/documentSymbol(58)
+I[11:00:14.063] <-- textDocument/semanticTokens/full(59)
+I[11:00:14.068] Built preamble of size 1483000 for file /usr/include/X11/Xlib-xcb.h version 1 in 0.04 seconds
+I[11:00:14.068] --> workspace/semanticTokens/refresh(5)
+I[11:00:14.069] <-- reply(5)
+I[11:00:14.070] <-- textDocument/inlayHint(60)
+I[11:00:14.070] <-- textDocument/documentLink(61)
+I[11:00:14.071] --> textDocument/publishDiagnostics
+I[11:00:14.071] --> textDocument/inactiveRegions
+I[11:00:14.071] --> reply:textDocument/codeAction(57) 38 ms
+I[11:00:14.071] --> reply:textDocument/documentSymbol(58) 38 ms
+I[11:00:14.071] --> reply:textDocument/semanticTokens/full(59) 7 ms
+I[11:00:14.071] --> reply:textDocument/inlayHint(60) 1 ms
+I[11:00:14.071] --> reply:textDocument/documentLink(61) 1 ms
+I[11:00:14.071] --> textDocument/clangd.fileStatus
+I[11:00:14.192] <-- textDocument/definition(62)
+I[11:00:14.192] --> reply:textDocument/definition(62) 0 ms
+I[11:00:14.192] --> textDocument/clangd.fileStatus
+I[11:00:14.220] <-- textDocument/definition(63)
+I[11:00:14.220] --> reply:textDocument/definition(63) 0 ms
+I[11:00:14.220] --> textDocument/clangd.fileStatus
+I[11:00:14.228] <-- textDocument/foldingRange(64)
+I[11:00:14.229] --> reply:textDocument/foldingRange(64) 0 ms
+I[11:00:14.232] <-- textDocument/definition(65)
+I[11:00:14.232] --> reply:textDocument/definition(65) 0 ms
+I[11:00:14.232] --> textDocument/clangd.fileStatus
+I[11:00:14.329] <-- textDocument/documentSymbol(66)
+I[11:00:14.329] --> reply:textDocument/documentSymbol(66) 0 ms
+I[11:00:14.329] --> textDocument/clangd.fileStatus
+I[11:00:14.379] <-- textDocument/semanticTokens/full/delta(67)
+I[11:00:14.379] --> reply:textDocument/semanticTokens/full/delta(67) 0 ms
+I[11:00:14.379] --> textDocument/clangd.fileStatus
+I[11:00:15.925] <-- textDocument/codeAction(68)
+I[11:00:15.926] --> reply:textDocument/codeAction(68) 0 ms
+I[11:00:15.926] --> textDocument/clangd.fileStatus
+I[11:00:17.743] <-- textDocument/codeAction(69)
+I[11:00:17.744] --> reply:textDocument/codeAction(69) 0 ms
+I[11:00:17.744] --> textDocument/clangd.fileStatus
+I[11:00:20.840] <-- textDocument/documentHighlight(70)
+I[11:00:20.840] --> reply:textDocument/documentHighlight(70) 0 ms
+I[11:00:20.840] --> textDocument/clangd.fileStatus
+I[11:00:20.978] <-- textDocument/documentHighlight(71)
+I[11:00:20.978] --> reply:textDocument/documentHighlight(71) 0 ms
+I[11:00:20.978] --> textDocument/clangd.fileStatus
+I[11:00:21.178] <-- textDocument/codeAction(72)
+I[11:00:21.178] --> reply:textDocument/codeAction(72) 0 ms
+I[11:00:21.178] --> textDocument/clangd.fileStatus
+I[11:00:21.642] <-- textDocument/hover(73)
+I[11:00:21.643] --> reply:textDocument/hover(73) 0 ms
+I[11:00:21.643] --> textDocument/clangd.fileStatus
+I[11:00:21.873] <-- textDocument/documentHighlight(74)
+I[11:00:21.873] --> reply:textDocument/documentHighlight(74) 0 ms
+I[11:00:21.873] --> textDocument/clangd.fileStatus
+I[11:00:22.073] <-- textDocument/codeAction(75)
+I[11:00:22.073] --> reply:textDocument/codeAction(75) 0 ms
+I[11:00:22.073] --> textDocument/clangd.fileStatus
+I[11:00:22.748] <-- textDocument/didClose
+I[11:00:22.748] --> textDocument/publishDiagnostics
+I[11:00:22.753] <-- textDocument/codeAction(76)
+I[11:00:22.753] --> reply:textDocument/codeAction(76) 0 ms
+I[11:00:22.753] --> textDocument/clangd.fileStatus
+I[11:00:22.759] <-- textDocument/inlayHint(77)
+I[11:00:22.759] <-- textDocument/documentLink(78)
+I[11:00:22.759] --> reply:textDocument/inlayHint(77) 0 ms
+I[11:00:22.759] --> reply:textDocument/documentLink(78) 0 ms
+I[11:00:22.759] --> textDocument/clangd.fileStatus
+I[11:00:22.804] <-- textDocument/documentHighlight(79)
+I[11:00:22.804] --> reply:textDocument/documentHighlight(79) 0 ms
+I[11:00:22.804] --> textDocument/clangd.fileStatus
+I[11:00:22.950] <-- textDocument/foldingRange(80)
+I[11:00:22.950] --> reply:textDocument/foldingRange(80) 0 ms
+I[11:00:23.001] <-- textDocument/codeAction(81)
+I[11:00:23.002] --> reply:textDocument/codeAction(81) 0 ms
+I[11:00:23.002] --> textDocument/clangd.fileStatus
+I[11:00:23.048] <-- textDocument/semanticTokens/full/delta(82)
+I[11:00:23.049] --> reply:textDocument/semanticTokens/full/delta(82) 0 ms
+I[11:00:23.049] --> textDocument/clangd.fileStatus
+I[11:00:23.050] <-- textDocument/documentSymbol(83)
+I[11:00:23.050] --> reply:textDocument/documentSymbol(83) 0 ms
+I[11:00:23.050] --> textDocument/clangd.fileStatus
+I[11:00:23.335] <-- textDocument/codeAction(84)
+I[11:00:23.335] --> reply:textDocument/codeAction(84) 0 ms
+I[11:00:23.335] --> textDocument/clangd.fileStatus
+I[11:00:25.015] <-- textDocument/documentHighlight(85)
+I[11:00:25.015] --> reply:textDocument/documentHighlight(85) 0 ms
+I[11:00:25.015] --> textDocument/clangd.fileStatus
+I[11:00:25.527] <-- textDocument/codeAction(86)
+I[11:00:25.527] --> reply:textDocument/codeAction(86) 0 ms
+I[11:00:25.527] --> textDocument/clangd.fileStatus
+I[11:00:26.351] <-- textDocument/codeAction(87)
+I[11:00:26.352] --> reply:textDocument/codeAction(87) 0 ms
+I[11:00:26.352] --> textDocument/clangd.fileStatus
+I[11:00:26.857] <-- textDocument/codeAction(88)
+I[11:00:26.857] --> reply:textDocument/codeAction(88) 0 ms
+I[11:00:26.857] --> textDocument/clangd.fileStatus
+I[11:00:27.893] <-- textDocument/codeAction(89)
+I[11:00:27.893] --> reply:textDocument/codeAction(89) 0 ms
+I[11:00:27.893] --> textDocument/clangd.fileStatus
+I[11:00:28.263] <-- textDocument/codeAction(90)
+I[11:00:28.263] --> reply:textDocument/codeAction(90) 0 ms
+I[11:00:28.263] --> textDocument/clangd.fileStatus
+I[11:00:29.587] <-- textDocument/codeAction(91)
+I[11:00:29.587] --> reply:textDocument/codeAction(91) 0 ms
+I[11:00:29.587] --> textDocument/clangd.fileStatus
+I[11:00:31.342] <-- textDocument/didOpen
+I[11:00:31.343] Failed to find compilation database for /home/matt/Repos/tinywm/display.h
+I[11:00:31.343] ASTWorker building file /home/matt/Repos/tinywm/display.h version 1 with command clangd fallback
+[/home/matt/Repos/tinywm]
+/usr/lib/llvm/21/bin/clang -xobjective-c++-header -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /home/matt/Repos/tinywm/display.h
+I[11:00:31.343] --> textDocument/clangd.fileStatus
+I[11:00:31.347] <-- textDocument/codeAction(92)
+I[11:00:31.347] <-- textDocument/documentSymbol(93)
+I[11:00:31.358] <-- textDocument/semanticTokens/full(94)
+I[11:00:31.360] <-- textDocument/documentLink(95)
+I[11:00:31.360] <-- textDocument/inlayHint(96)
+I[11:00:31.365] Built preamble of size 1061412 for file /home/matt/Repos/tinywm/display.h version 1 in 0.02 seconds
+I[11:00:31.365] --> workspace/semanticTokens/refresh(6)
+I[11:00:31.365] <-- reply(6)
+I[11:00:31.369] --> textDocument/publishDiagnostics
+I[11:00:31.369] --> textDocument/inactiveRegions
+I[11:00:31.369] --> reply:textDocument/codeAction(92) 22 ms
+I[11:00:31.369] --> reply:textDocument/documentSymbol(93) 22 ms
+I[11:00:31.370] --> reply:textDocument/semanticTokens/full(94) 11 ms
+I[11:00:31.370] --> reply:textDocument/documentLink(95) 9 ms
+I[11:00:31.370] --> reply:textDocument/inlayHint(96) 9 ms
+I[11:00:31.370] --> textDocument/clangd.fileStatus
+I[11:00:31.544] <-- textDocument/foldingRange(97)
+I[11:00:31.545] --> reply:textDocument/foldingRange(97) 0 ms
+I[11:00:31.645] <-- textDocument/documentSymbol(98)
+I[11:00:31.645] --> reply:textDocument/documentSymbol(98) 0 ms
+I[11:00:31.645] --> textDocument/clangd.fileStatus
+I[11:00:31.674] <-- textDocument/semanticTokens/full/delta(99)
+I[11:00:31.674] --> reply:textDocument/semanticTokens/full/delta(99) 0 ms
+I[11:00:31.674] --> textDocument/clangd.fileStatus
+I[11:00:33.211] <-- textDocument/documentHighlight(100)
+I[11:00:33.211] --> reply:textDocument/documentHighlight(100) 0 ms
+I[11:00:33.211] --> textDocument/clangd.fileStatus
+I[11:00:33.411] <-- textDocument/codeAction(101)
+I[11:00:33.411] --> reply:textDocument/codeAction(101) 0 ms
+I[11:00:33.411] --> textDocument/clangd.fileStatus
+I[11:00:34.503] <-- textDocument/hover(102)
+I[11:00:34.503] --> reply:textDocument/hover(102) 0 ms
+I[11:00:34.503] --> textDocument/clangd.fileStatus
+I[11:00:35.404] <-- textDocument/didClose
+I[11:00:35.404] --> textDocument/publishDiagnostics
+I[11:00:35.410] <-- textDocument/codeAction(103)
+I[11:00:35.410] --> reply:textDocument/codeAction(103) 0 ms
+I[11:00:35.410] --> textDocument/clangd.fileStatus
+I[11:00:35.415] <-- textDocument/inlayHint(104)
+I[11:00:35.416] --> reply:textDocument/inlayHint(104) 0 ms
+I[11:00:35.416] --> textDocument/clangd.fileStatus
+I[11:00:35.416] <-- textDocument/documentLink(105)
+I[11:00:35.416] --> reply:textDocument/documentLink(105) 0 ms
+I[11:00:35.416] --> textDocument/clangd.fileStatus
+I[11:00:35.606] <-- textDocument/foldingRange(106)
+I[11:00:35.606] --> reply:textDocument/foldingRange(106) 0 ms
+I[11:00:35.704] <-- textDocument/semanticTokens/full/delta(107)
+I[11:00:35.705] --> reply:textDocument/semanticTokens/full/delta(107) 0 ms
+I[11:00:35.705] --> textDocument/clangd.fileStatus
+I[11:00:35.706] <-- textDocument/documentSymbol(108)
+I[11:00:35.706] --> reply:textDocument/documentSymbol(108) 0 ms
+I[11:00:35.706] --> textDocument/clangd.fileStatus
+I[11:00:56.978] <-- textDocument/didOpen
+I[11:00:56.979] Failed to find compilation database for /home/matt/Repos/tinywm/display.h
+I[11:00:56.979] ASTWorker building file /home/matt/Repos/tinywm/display.h version 1 with command clangd fallback
+[/home/matt/Repos/tinywm]
+/usr/lib/llvm/21/bin/clang -xobjective-c++-header -resource-dir=/usr/lib/llvm/21/lib/clang/21 -- /home/matt/Repos/tinywm/display.h
+I[11:00:56.979] --> textDocument/clangd.fileStatus
+I[11:00:56.984] <-- textDocument/codeAction(109)
+I[11:00:56.984] <-- textDocument/documentSymbol(110)
+I[11:00:56.996] Built preamble of size 1061412 for file /home/matt/Repos/tinywm/display.h version 1 in 0.02 seconds
+I[11:00:56.996] --> workspace/semanticTokens/refresh(7)
+I[11:00:56.997] <-- reply(7)
+I[11:00:56.999] <-- textDocument/semanticTokens/full(111)
+I[11:00:57.001] --> textDocument/publishDiagnostics
+I[11:00:57.001] --> textDocument/inactiveRegions
+I[11:00:57.001] --> reply:textDocument/codeAction(109) 16 ms
+I[11:00:57.001] --> reply:textDocument/documentSymbol(110) 16 ms
+I[11:00:57.001] --> reply:textDocument/semanticTokens/full(111) 1 ms
+I[11:00:57.001] --> textDocument/clangd.fileStatus
+I[11:00:57.002] <-- textDocument/documentLink(112)
+I[11:00:57.002] <-- textDocument/inlayHint(113)
+I[11:00:57.002] --> reply:textDocument/documentLink(112) 0 ms
+I[11:00:57.002] --> reply:textDocument/inlayHint(113) 0 ms
+I[11:00:57.002] --> textDocument/clangd.fileStatus
+I[11:00:57.180] <-- textDocument/foldingRange(114)
+I[11:00:57.181] --> reply:textDocument/foldingRange(114) 0 ms
+I[11:00:57.233] <-- textDocument/codeAction(115)
+I[11:00:57.233] --> reply:textDocument/codeAction(115) 0 ms
+I[11:00:57.233] --> textDocument/clangd.fileStatus
+I[11:00:57.281] <-- textDocument/documentSymbol(116)
+I[11:00:57.281] --> reply:textDocument/documentSymbol(116) 0 ms
+I[11:00:57.281] --> textDocument/clangd.fileStatus
+I[11:00:57.309] <-- textDocument/semanticTokens/full/delta(117)
+I[11:00:57.309] --> reply:textDocument/semanticTokens/full/delta(117) 0 ms
+I[11:00:57.310] --> textDocument/clangd.fileStatus
+I[11:00:57.762] <-- textDocument/inlayHint(118)
+I[11:00:57.762] --> reply:textDocument/inlayHint(118) 0 ms
+I[11:00:57.762] --> textDocument/clangd.fileStatus
+I[11:00:57.808] <-- textDocument/inlayHint(119)
+I[11:00:57.808] --> reply:textDocument/inlayHint(119) 0 ms
+I[11:00:57.808] --> textDocument/clangd.fileStatus
+I[11:00:57.846] <-- textDocument/inlayHint(120)
+I[11:00:57.847] --> reply:textDocument/inlayHint(120) 0 ms
+I[11:00:57.847] --> textDocument/clangd.fileStatus
+I[11:00:57.997] <-- textDocument/inlayHint(121)
+I[11:00:57.997] --> reply:textDocument/inlayHint(121) 0 ms
+I[11:00:57.997] --> textDocument/clangd.fileStatus
+I[11:00:58.056] <-- textDocument/inlayHint(122)
+I[11:00:58.056] --> reply:textDocument/inlayHint(122) 0 ms
+I[11:00:58.056] --> textDocument/clangd.fileStatus
+I[11:00:58.098] <-- textDocument/inlayHint(123)
+I[11:00:58.098] --> reply:textDocument/inlayHint(123) 0 ms
+I[11:00:58.098] --> textDocument/clangd.fileStatus
+I[11:00:58.217] <-- textDocument/inlayHint(124)
+I[11:00:58.217] --> reply:textDocument/inlayHint(124) 0 ms
+I[11:00:58.217] --> textDocument/clangd.fileStatus
+I[11:00:59.940] <-- textDocument/inlayHint(125)
+I[11:00:59.940] --> reply:textDocument/inlayHint(125) 0 ms
+I[11:00:59.940] --> textDocument/clangd.fileStatus
+I[11:01:02.611] <-- textDocument/inlayHint(126)
+I[11:01:02.611] --> reply:textDocument/inlayHint(126) 0 ms
+I[11:01:02.611] --> textDocument/clangd.fileStatus
+I[11:01:02.720] <-- textDocument/hover(127)
+I[11:01:02.721] --> reply:textDocument/hover(127) 0 ms
+I[11:01:02.721] --> textDocument/clangd.fileStatus
+I[11:01:04.620] <-- textDocument/codeAction(128)
+I[11:01:04.620] --> reply:textDocument/codeAction(128) 0 ms
+I[11:01:04.620] --> textDocument/clangd.fileStatus
+I[11:01:11.925] <-- textDocument/didClose
+I[11:01:11.925] --> textDocument/publishDiagnostics
+I[11:01:18.300] <-- $/setTrace
+I[11:01:18.300] unhandled notification $/setTrace
+I[11:01:18.348] <-- $/setTrace
+I[11:01:18.348] unhandled notification $/setTrace

@@ -1,0 +1,29 @@
+2026-01-15 21:37:22.386 [info] Started local extension host with pid 10828.
+2026-01-15 21:37:22.397 [info] Started initializing default profile extensions in extensions installation folder. file:///home/matt/.vscode-oss/extensions
+2026-01-15 21:37:22.421 [info] ComputeTargetPlatform: linux-x64
+2026-01-15 21:37:22.444 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/matt/.vscode-oss/extensions
+2026-01-15 21:37:22.497 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-01-15 21:37:25.169 [info] [perf] Render performance baseline is 24ms
+2026-01-15 21:37:40.168 [error] SignatureVerificationInternal: Signature verification was not executed.
+    at yh.xb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:63971)
+    at async yh.wb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62886)
+2026-01-15 21:37:40.187 [error] Signature verification was not executed.: SignatureVerificationInternal: Signature verification was not executed.
+    at yh.xb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:63971)
+    at async yh.wb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62886)
+2026-01-15 21:37:55.154 [error] SignatureVerificationInternal: Signature verification was not executed.
+    at yh.xb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:63971)
+    at async yh.wb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62886)
+2026-01-15 21:37:55.161 [error] Signature verification was not executed.: SignatureVerificationInternal: Signature verification was not executed.
+    at yh.xb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:63971)
+    at async yh.wb (file:///usr/lib/code-oss/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:62886)
+2026-01-15 21:38:01.518 [error] Extension 'ms-vscode.cpptools CANNOT USE these API proposals 'terminalDataWriteEvent, chatParticipantAdditions'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2026-01-15 21:38:01.652 [error] [Extension Host] (node:10828) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-01-15 21:38:27.560 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-01-15 21:38:27.589 [info] Started local extension host with pid 11103.
+2026-01-15 21:38:27.669 [info] ComputeTargetPlatform: linux-x64
+2026-01-15 21:38:27.670 [error] Extension 'ms-vscode.cpptools CANNOT USE these API proposals 'terminalDataWriteEvent, chatParticipantAdditions'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2026-01-15 21:38:30.044 [error] Extension 'ms-vscode.cpptools CANNOT USE these API proposals 'terminalDataWriteEvent, chatParticipantAdditions'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2026-01-15 21:38:30.175 [info] [perf] Render performance baseline is 10ms
+2026-01-15 21:38:30.175 [error] [Extension Host] (node:11103) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)

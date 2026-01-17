@@ -1,0 +1,3 @@
+project('meson', 'cpp')
+inc = include_directories('include')
+executable('app', ['main.cpp', 'src/hi.cpp'], include_directories: inc)
