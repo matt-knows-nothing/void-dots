@@ -17,6 +17,23 @@ vim.keymap.set({ "n", "i", "v" }, "<C-q>", function()
   vim.cmd("q!")
 end, { desc = "Force quit" })
 vim.o.clipboard = "unnamedplus"
+vim.keymap.set("n", "<Tab>", ":bnext<CR>", { desc = "Next buffer" })
+vim.keymap.set("n", "<S-Tab>", ":bprevious<CR>", { desc = "Previous buffer" })
+vim.keymap.set("n", "<C-c>", function()
+  vim.cmd.bdelete()
+end, { desc = "Close buffer" })
+vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
+vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
+for i = 1, 9 do
+  vim.keymap.set("n", "<leader>" .. i, function()
+    local bufs = vim.fn.getbufinfo({ buflisted = 1 })
+    if bufs[i] then
+      vim.api.nvim_set_current_buf(bufs[i].bufnr)
+    end
+  end, { desc = "Go to buffer " .. i })
+end
+
+
 
 -- Lazy Package Manager
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
@@ -76,24 +93,24 @@ local file_management = {
       require("nvim-tree").setup({})
     end,
   },
-  -- {
-  --   {
-  --     'akinsho/bufferline.nvim',
-  --     version = "*",
-  --     dependencies = "nvim-tree/nvim-web-devicons",
-  --     opts = {
-  --       options = {
-  --         numbers = "ordinal",
-  --         indicator_icon = ' ',
-  --         separator_style = { '', '' },
-  --         tab_size = 0,
-  --         buffer_close_icon = '',
-  --         modified_icon = '',
-  --         close_icon = '',
-  --       }
-  --     },
-  --   },
-  -- }
+  {
+    {
+      'akinsho/bufferline.nvim',
+      version = "*",
+      dependencies = "nvim-tree/nvim-web-devicons",
+      opts = {
+        options = {
+          numbers = "ordinal",
+          indicator_icon = ' ',
+          separator_style = { '', '' },
+          tab_size = 0,
+          buffer_close_icon = '',
+          modified_icon = '',
+          close_icon = '',
+        }
+      },
+    },
+  }
 }
 
 -- vim.api.nvim_create_autocmd("ColorScheme", {
@@ -299,9 +316,8 @@ local lsp_extras = {
     ---@type blink.cmp.Config
     opts = {
       keymap = {
-        preset = "super-tab",
-
-        ["<CR>"] = { "accept", "fallback" },
+        -- preset = "super-tab",
+        ["<Tab>"] = { "accept", "fallback" },
         ["<C-j>"] = { "select_next", "fallback" },
         ["<C-k>"] = { "select_prev", "fallback" },
       },
@@ -369,6 +385,10 @@ local lsp_extras = {
 local utils = {
   {
     "lewis6991/gitsigns.nvim",
+  },
+  {
+    "folke/which-key.nvim",
+    opts = {},
   },
   -- {
   --   "folke/noice.nvim",
@@ -560,6 +580,51 @@ local aesthetics = {
       },
     },
   },
+  {
+    "goolord/alpha-nvim",
+    dependencies = { 'nvim-tree/nvim-web-devicons' },
+    event = "VimEnter",
+    config = function()
+      local alpha = require("alpha")
+      local dashboard = require("alpha.themes.dashboard")
+
+      -- ASCII header
+      dashboard.section.header.val = {
+        "███╗   ██╗██╗   ██╗██╗███╗   ███╗",
+        "████╗  ██║██║   ██║██║████╗ ████║",
+        "██╔██╗ ██║██║   ██║██║██╔████╔██║",
+        "██║╚██╗██║╚██╗ ██╔╝██║██║╚██╔╝██║",
+        "██║ ╚████║ ╚████╔╝ ██║██║ ╚═╝ ██║",
+        "╚═╝  ╚═══╝  ╚═══╝  ╚═╝╚═╝     ╚═╝",
+      }
+
+      -- Buttons (your keybinds)
+      dashboard.section.buttons.val = {
+        dashboard.button("f", "󰱼  Find file", ":Telescope find_files<CR>"),
+        dashboard.button("r", "󰄉  Recent files", ":Telescope oldfiles<CR>"),
+        dashboard.button("g", "  Git status", ":Telescope git_status<CR>"),
+        dashboard.button("n", "  New file", ":ene | startinsert<CR>"),
+        dashboard.button("q", "󰩈  Quit", ":qa<CR>"),
+      }
+
+      -- Footer (optional)
+      dashboard.section.footer.val = {
+        "neovim > everything else",
+      }
+
+      -- Layout spacing
+      dashboard.config.layout = {
+        { type = "padding", val = 5 },
+        dashboard.section.header,
+        { type = "padding", val = 2 },
+        dashboard.section.buttons,
+        { type = "padding", val = 2 },
+        dashboard.section.footer,
+      }
+
+      alpha.setup(dashboard.config)
+    end,
+  },
 }
 
 local one_liners = {
@@ -588,6 +653,15 @@ local one_liners = {
   },
 }
 
+local function startup()
+  vim.api.nvim_create_autocmd("User", {
+    pattern = "AlphaReady",
+    callback = function()
+      vim.bo.buflisted = true
+    end
+  })
+end
+
 require("lazy").setup({
   file_management,
   pre_lsp,
@@ -599,3 +673,5 @@ require("lazy").setup({
   -- spec = {},
   change_detection = { notify = false },
 })
+
+startup()

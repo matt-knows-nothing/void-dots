@@ -1,3 +1,0 @@
-project('meson', 'cpp')
-inc = include_directories('include')
-executable('app', ['main.cc', 'src/hi.cc'], include_directories: inc)

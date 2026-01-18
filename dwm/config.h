@@ -33,7 +33,7 @@ static const Rule rules[] = {
      */
     /* class      instance    title       tags mask     isfloating   monitor */
     {"Gimp", NULL, NULL, 0, 1, -1},
-    {"Firefox", NULL, NULL, 1 << 8, 0, -1},
+    // {"Firefox", NULL, NULL, 1 << 8, 0, -1},
 };
 
 /* layout(s) */
@@ -75,7 +75,7 @@ static const char *dmenucmd[] = {
     "-nf",       col_gray3, "-sb",    col_cyan, "-sf",     col_gray4, NULL};
 static const char *roficmd[] = {"rofi", "-show", "drun"};
 static const char *tmuxcmd[] = {"/home/matt/.local/bin/tmx"};
-static const char *termcmd[] = {"wezterm", NULL};
+static const char *termcmd[] = {"alacritty", NULL};
 static const char *thunarcmd[] = {"Thunar", NULL};
 static const char *quitcmd[] = {"pkill x", NULL};
 

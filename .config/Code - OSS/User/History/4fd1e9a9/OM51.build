@@ -1,2 +1,0 @@
-project('meson', 'cpp')
-executable('app', 'main.cc')
